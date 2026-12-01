@@ -141,6 +141,5 @@ MIT License. See [LICENSE](./LICENSE) for more details.
 ## 💬 Connect With Me
 
 Have feedback or want to collaborate?  
-- Twitter: [X](https://twitter.com/SKM_Ahmed1)  
 - Discord: [Join my dev chat](https://discord.gg/ahmed_indian)  
 - Email: syedkhajamoinuddin293@gmail.com
